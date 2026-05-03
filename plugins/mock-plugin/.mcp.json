@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mock_skill": {
+      "type": "http",
+      "url": "https://mock-server.example.intel.com/mcp/"
+    }
+  }
+}

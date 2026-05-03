@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "intel-sandbox/mock-plugin",
+  "title": "Mock MCP Server",
+  "description": "Mock MCP server demonstrating the notice field for plugins that require special access or prerequisites.",
+  "repository": {
+    "url": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "starters": [
+    {
+      "name": "mock-plugin",
+      "type": "http",
+      "url": "https://mock-server.example.intel.com/mcp/"
+    }
+  ]
+}

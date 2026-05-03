@@ -1,0 +1,40 @@
+{
+  "name": "ssl-agentic-stack",
+  "owner": {
+    "name": "Intel Sandbox",
+    "email": "ssl-agentic-stack@intel.com"
+  },
+  "metadata": {
+    "description": "A curated marketplace of plugins for the SSL Agentic Stack — covering certificate management, security scanning, and agent orchestration.",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "geni-dev-plugin",
+      "description": "Geni Dev plugin via the Geni MCP server for querying Intel internal knowledge bases.",
+      "version": "1.0.0",
+      "source": "./plugins/geni-dev-plugin"
+    },
+    {
+      "name": "vdc-plugin",
+      "description": "VDC plugin via the local VDC CLI MCP server for managing Intel Virtual Data Center resources.",
+      "version": "1.0.0",
+      "source": "./plugins/vdc-plugin",
+      "installScript": "install.ps1",
+      "checkCommand": "vdc"
+    },
+    {
+      "name": "trust-mcp-server",
+      "description": "MCP server plugin exposing The Rapid Unit Selection Tool (TRUST) selected features via the Model Context Protocol.",
+      "version": "1.0.0",
+      "source": "./plugins/trust-mcp-server"
+    },
+    {
+      "name": "mock-plugin",
+      "description": "Mock plugin demonstrating the notice field for plugins that require special access or prerequisites.",
+      "version": "1.0.0",
+      "source": "./plugins/mock-plugin",
+      "notice": "This is a mock plugin for demonstration purposes only. No real services are invoked. Intel internal use only."
+    }
+  ]
+}

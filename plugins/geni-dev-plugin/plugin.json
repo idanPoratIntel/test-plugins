@@ -1,0 +1,17 @@
+{
+  "name": "geni-dev-plugin",
+  "description": "Geni Dev plugin exposing AxonTool and HSDIndexTool via the Geni MCP server for querying Intel internal knowledge bases.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Intel Sandbox",
+    "email": "geni-agentic-stack@intel.com"
+  },
+  "license": "MIT",
+  "keywords": ["geni", "axon", "hsd", "mcp", "intel", "model-context-protocol"],
+  "category": "developer-tools",
+  "homepage": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+  "repository": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+  "agents": "agents/",
+  "skills": "skills/",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,12 @@
+{
+    "name": "ssl-marketplace-command",
+    "description": "Adds 'SSL: Check for Marketplace Updates' to the VS Code Command Palette.",
+    "version": "1.0.0",
+    "author": {
+        "name": "Intel Sandbox",
+        "email": "ssl-agentic-stack@intel.com"
+    },
+    "license": "MIT",
+    "keywords": ["vscode-extension", "marketplace", "ssl", "command-palette"],
+    "category": "tooling"
+}

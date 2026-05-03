@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "trust-mcp-server",
+  "title": "TRUST MCP Server",
+  "description": "MCP server exposing The Rapid Unit Selection Tool (TRUST) selected features directly in your AI agent workflow.",
+  "repository": {
+    "url": "https://labasaservice.visualstudio.com/Data-Automation/_git/trust-utc-service",
+    "source": "azure"
+  },
+  "version": "1.0.0",
+  "starters": [
+    {
+      "name": "trust-mcp-server",
+      "type": "http",
+      "url": "https://laas-aks-dev06.laas.icloud.intel.com/trust-utc-service/api/mcp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "vdc-plugin",
+  "description": "VDC plugin exposing Intel VDC tools via the local VDC CLI MCP server for managing Virtual Data Center resources.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Intel Sandbox",
+    "email": "ssl-agentic-stack@intel.com"
+  },
+  "license": "MIT",
+  "keywords": ["vdc", "virtual-data-center", "mcp", "intel", "model-context-protocol", "cli"],
+  "category": "developer-tools",
+  "homepage": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+  "repository": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+  "agents": "agents/",
+  "skills": "skills/",
+  "mcpServers": "./.mcp.json",
+  "installer": {
+    "windows": {
+      "script": "install.ps1",
+      "note": "Hosts can run this at plugin install time. MCP also installs the CLI on first server start (Windows) via ensure-vdc-and-start-mcp.js."
+    }
+  }
+}

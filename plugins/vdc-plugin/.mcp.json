@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vdc": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${userHome}/.vscode/agent-plugins/github.com/intel-sandbox/SSL-Agent-Plugins/plugins/vdc-plugin/skills/install-vdc/scripts/ensure-vdc-and-start-mcp.js"
+      ]
+    }
+  }
+}

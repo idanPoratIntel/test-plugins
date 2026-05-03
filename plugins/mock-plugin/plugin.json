@@ -1,0 +1,18 @@
+{
+  "name": "mock-plugin",
+  "description": "Mock plugin demonstrating the notice field for plugins that require special access or prerequisites.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Intel Sandbox",
+    "email": "ssl-agentic-stack@intel.com"
+  },
+  "license": "MIT",
+  "keywords": ["mock", "example", "notice", "ssl", "intel", "model-context-protocol"],
+  "category": "developer-tools",
+  "homepage": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+  "repository": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+  "notice": "This is a mock plugin for demonstration purposes only. No real services are invoked. Intel internal use only.",
+  "agents": "agents/",
+  "skills": "skills/",
+  "mcpServers": "./.mcp.json"
+}

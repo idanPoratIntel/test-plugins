@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "intel-sandbox/geni-dev-plugin",
+  "title": "Geni Dev MCP Server",
+  "description": "MCP server querying Intel internal Axon and HSD knowledge bases directly in your AI agent workflow.",
+  "repository": {
+    "url": "https://github.com/intel-sandbox/SSL-Agent-Plugins",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "starters": [
+    {
+      "name": "geni-dev-plugin",
+      "type": "http",
+      "url": "https://laas-aks-dev04.laas.icloud.intel.com/agentgateway/api/a2a/geni/genimcpserver/"
+    }
+  ]
+}
