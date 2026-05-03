@@ -1,0 +1,22 @@
+name: Mirror to intel-sandbox/SSL-Agent-Plugins
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push mirror to SSL-Agent-Plugins
+        run: |
+          git remote add destination https://x-access-token:${{ secrets.SSL_AGENT_PLUGINS_TOKEN }}@github.com/intel-sandbox/SSL-Agent-Plugins.git
+          # --mirror syncs all refs (branches, tags) to keep the destination an exact copy
+          git push destination --mirror
